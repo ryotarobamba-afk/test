@@ -13,3 +13,5 @@ cv2.imshow('Original', img)
 cv2.imshow('Mask', mask1)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
+
+divm
